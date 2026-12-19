@@ -26,4 +26,4 @@ Desktop app for fast metadata tagging of a family photo archive.
 </tr>
 </table>
 
-📷 Photography: [Instagram](https://www.instagram.com/wsjusa)
+📷 Photography: [Instagram](https://www.instagram.com/wsjusa212)
